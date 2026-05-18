@@ -1,82 +1,56 @@
-# Welcome to your Lovable project
+# Stellar Insight Archive Tool
 
-## Project info
+Stellar Insight Archive Tool is a market-ready front end for packaging Earth-observation archives into a product story. It is positioned for teams working across satellite imagery, LiDAR, signal-derived context, and weather-balloon telemetry who need a clear path from discovery to expert review and developer implementation.
 
-**URL**: https://lovable.dev/projects/d5b200d9-717d-43b4-bf49-d12a62cdfaf8
+## Product positioning
 
-## How can I edit this code?
+The current release turns the repository into a polished launch asset instead of a placeholder prototype. It is optimized for:
 
-There are several ways of editing your application.
+- presenting a refined product concept to buyers and partners
+- framing open-access and commercial geospatial data sources in one place
+- supporting expert-led workflows before a full backend platform exists
+- giving developers deployment and go-to-market context immediately
 
-**Use Lovable**
+## What ships in this release
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/d5b200d9-717d-43b4-bf49-d12a62cdfaf8) and start prompting.
+- A finished landing page for the Stellar Insight concept
+- Clear messaging for satellite, LiDAR, signals, and atmospheric archive workflows
+- Market-facing positioning for open-data discovery and developer access
+- Documentation for deployment, changelog tracking, go-to-market planning, and standards
 
-Changes made via Lovable will be committed automatically to this repo.
+## Quick start
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
+npm ci
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Open the local Vite URL printed in the terminal.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Production build
 
-**Use GitHub Codespaces**
+```bash
+npm run build
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+The build output is written to `dist/`.
 
-## What technologies are used for this project?
+## Linting
 
-This project is built with:
+```bash
+npm run lint
+```
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Note: the repository currently contains pre-existing lint issues in scaffolded shared UI files that are outside this release scope.
 
-## How can I deploy this project?
+## Deployment
 
-Simply open [Lovable](https://lovable.dev/projects/d5b200d9-717d-43b4-bf49-d12a62cdfaf8) and click on Share -> Publish.
+See [DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md) for step-by-step deployment guidance.
 
-## Can I connect a custom domain to my Lovable project?
+## Go-to-market
 
-Yes, you can!
+See [GO_TO_MARKET.md](./GO_TO_MARKET.md) for the positioning, target buyers, pricing direction, and launch motion.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## Standards
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
-
----
-
-## Test
-
-| Feature | Status |
-|---------|--------|
-| Feature | ✅ Ready |
-
+See [REVVEL-STANDARDS.md](./REVVEL-STANDARDS.md) for the working delivery standards applied in this repository.
