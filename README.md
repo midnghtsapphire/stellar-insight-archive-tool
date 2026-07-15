@@ -1,5 +1,9 @@
 # Stellar Insight Archive Tool
 
+
+<!-- AUTO-PACKAGE-BADGES:START -->
+
+<!-- AUTO-PACKAGE-BADGES:END -->
 Stellar Insight Archive Tool is a market-ready front end for packaging Earth-observation archives into a product story. It is positioned for teams working across satellite imagery, LiDAR, signal-derived context, and weather-balloon telemetry who need a clear path from discovery to expert review and developer implementation.
 
 ## Product positioning
